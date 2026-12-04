@@ -1,0 +1,25 @@
+{
+  "grupo": 13,
+  "slug": "empleou",
+  "nombre": "EmpleoU",
+  "dominio": "Bolsa de empleo y prácticas",
+  "lema": "Encontrar la práctica correcta con filtros que responden rápido.",
+  "color": "#2b9348",
+  "recurso": {
+    "plural": "Ofertas",
+    "singular": "Oferta",
+    "nombre": "Oferta",
+    "detalle": "Empresa y modalidad",
+    "categoria": "Tipo",
+    "cantidad": "Postulaciones"
+  },
+  "accion": {
+    "boton": "Postularme",
+    "plural": "Postulaciones",
+    "persona": "Estudiante",
+    "modo": "sumar_uno",
+    "unico": false,
+    "anonimo": false,
+    "monto": null
+  }
+}
